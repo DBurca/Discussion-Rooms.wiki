@@ -21,7 +21,7 @@ Bugs fixed:
 ### Version 3.2 Change log
 * Added an option to enable/disable audio notifications
 * Room list now refreshes every second
-* If you are disconnected from the room, you automaticly go back to the lobby
+* If you are disconnected from the room, you automatically go back to the lobby
 Bugs fixed:
 * Errors with kicking people
 * Chat notifications wouldn't work out of focus
